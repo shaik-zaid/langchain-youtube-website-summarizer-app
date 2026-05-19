@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+streamlit
+validators
+youtube-transcript-api
+unstructured
+beautifulsoup4
+lxml
+python-dotenv
+pytube
